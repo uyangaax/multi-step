@@ -24,8 +24,9 @@ const validate = (step, booking) => {
 
   if (step === 2) {
     if (!booking.fullName.trim()) errors.fullName = "Овог нэрээ бичнэ үү";
-    if (!/^\d{8}$/.test(booking.phone))
-      errors.phone = "Утас 8 оронтой байх ёстой";
+    if (booking.phone.length !== 8)
+      errors.phone = "Утасны дугаар 8 оронтой байх ёстой";
+
     const people = Number(booking.people);
     if (!Number.isInteger(people) || people < 1 || people > 10) {
       errors.people = "1–10 хүн";

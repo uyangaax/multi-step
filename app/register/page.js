@@ -1,4 +1,3 @@
-import TourBooking from "../tour/TourBooking";
 import RegisterForm from "./components/RegisterForm";
 
 export default function RegisterPage() {
